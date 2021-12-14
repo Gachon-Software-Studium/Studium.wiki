@@ -1,5 +1,5 @@
 # Studium
-Studium is study helper program that using Drowsiness Detection and OpenPose with gif files. <br>To prevent drowsiness when studying we add gaming point using stickers and motion estimate. We hope this program will help you concentrate on studies
+Studium is study helper program that using Drowsiness Detection and OpenPose with gif files. <br>To prevent drowsiness when studying we add gaming point using stickers and motion estimate.<br> We hope this program will help you concentrate on studies
 Not perfect now.
 
 # Key features
